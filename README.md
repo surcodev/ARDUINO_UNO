@@ -13,3 +13,9 @@
 ## UBEC 6A
 - Compatibilidad amplia con sistemas de batería de coche y avión Este BEC estabilizador de voltaje es ideal para uso en aviones RC y vehículos de radiocontrol
 - [https://es.aliexpress.com/item/1005007328331767.html](https://es.aliexpress.com/item/1005007328331767.html)
+
+## Pantalla OLED de 0,96 pulgadas SSD1315
+- Arduino (Uno, Mega, Nano), ESP32, Raspberry Pi, entre otros
+- Pantalla blanca
+- Resolución: 128 × 64 píxeles
+- [https://mtlab.pe/producto/pantalla-oled-0-96-128x64-i2c-spi-3-3-v-5-v-varios-colores/?srsltid=AY6E960HC1egqSvdtSvuzDCSihKtjisHD4IWHNZKKM_LN7FOJzT05fSz](https://mtlab.pe/producto/pantalla-oled-0-96-128x64-i2c-spi-3-3-v-5-v-varios-colores/?srsltid=AY6E960HC1egqSvdtSvuzDCSihKtjisHD4IWHNZKKM_LN7FOJzT05fSz)
